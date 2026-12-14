@@ -81,3 +81,19 @@ download from [Releases](https://github.com/newlooper/VirtualSpace/releases) pag
 ### Image
 
 ![05](https://github.com/newlooper/images/blob/main/VirtualSpace/05-SwitchVirtualDesktopInDirecti.gif?raw=true '05')
+
+## Code Signing Policy
+
+Free code signing provided by SignPath.io,
+certificate by SignPath Foundation.
+
+### Team
+
+- Committers and reviewers: [Dylan Cheng](https://github.com/newlooper)
+- Approvers: [Dylan Cheng](https://github.com/newlooper)
+
+### Privacy Policy
+
+This program will not transfer any information to other
+networked systems unless specifically requested by the user
+or the person installing or operating it.
